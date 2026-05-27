@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 1: Привітання</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Завдання 1: Введіть ім'я та прізвище</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="first_name">Ім'я:</label>
+        <input type="text" id="first_name" name="first_name" required><br><br>
+        <label for="last_name">Прізвище:</label>
+        <input type="text" id="last_name" name="last_name" required><br><br>
+        <input type="submit" value="Надіслати">
+    </form>
+</body>
+</html>

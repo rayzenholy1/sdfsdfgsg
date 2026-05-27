@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 2: Результат</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Результат</h1>
+    <p>Прості числа у діапазоні від {{ start }} до {{ end }}:</p>
+    {% if primes %}
+        <ul>
+        {% for prime in primes %}
+            <li>{{ prime }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>У вказаному діапазоні простих чисел не знайдено.</p>
+    {% endif %}
+    <a href="{% url 'task2' %}">Повернутися до форми</a>
+</body>
+</html>

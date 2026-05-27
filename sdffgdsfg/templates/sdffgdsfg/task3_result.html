@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 3: Результат</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Результат підписки</h1>
+    <h2>Отримані дані користувача:</h2>
+    <ul>
+        <li>Ім'я: {{ user_data.first_name }}</li>
+        <li>Прізвище: {{ user_data.last_name }}</li>
+        <li>Вік: {{ user_data.age }}</li>
+        <li>Стать: {{ user_data.gender }}</li>
+        <li>Email: {{ user_data.email }}</li>
+    </ul>
+    <a href="{% url 'task3' %}">Повернутися до форми</a>
+</body>
+</html>

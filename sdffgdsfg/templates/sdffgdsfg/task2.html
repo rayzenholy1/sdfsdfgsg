@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 2: Прості числа</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Завдання 2: Прості числа у діапазоні</h1>
+    {% if error %}
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+    <form method="post">
+        {% csrf_token %}
+        <label for="start">Початок діапазону:</label>
+        <input type="number" id="start" name="start" required><br><br>
+        <label for="end">Кінець діапазону:</label>
+        <input type="number" id="end" name="end" required><br><br>
+        <input type="submit" value="Знайти прості числа">
+    </form>
+</body>
+</html>

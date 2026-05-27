@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 3: Підписка на новини</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Завдання 3: Підписка на новини вашої компанії</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="first_name">Ім'я:</label>
+        <input type="text" id="first_name" name="first_name" required><br><br>
+        <label for="last_name">Прізвище:</label>
+        <input type="text" id="last_name" name="last_name" required><br><br>
+        <label for="age">Вік:</label>
+        <input type="number" id="age" name="age" required><br><br>
+        <label for="gender">Стать:</label><br>
+        <input type="radio" id="male" name="gender" value="Чоловік" required>
+        <label for="male">Чоловік</label><br>
+        <input type="radio" id="female" name="gender" value="Жінка" required>
+        <label for="female">Жінка</label><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <input type="submit" value="Підписатися">
+    </form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 4: Результат</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Результат</h1>
+    <h2>Таблиця множення від {{ start }} до {{ end }}</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th></th>
+                {% for num in numbers %}
+                    <th>{{ num }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in table %}
+                <tr>
+                    <th>{{ forloop.counter0|add:start }}</th>
+                    {% for cell in row %}
+                        <td>{{ cell }}</td>
+                    {% endfor %}
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <br>
+    <a href="{% url 'task4' %}">Повернутися до форми</a>
+</body>
+</html>
